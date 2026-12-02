@@ -12,8 +12,7 @@ content:
 # Description: SUSE UI bundle
 ui:
   bundle:
-    url: https://github.com/SUSEdoc/dsc-style-bundle/blob/main/default-ui/ui-bundle.zip?raw=true
-    snapshot: true
+    url: ./dsc-style-bundle/default-ui/ui-bundle.zip
   supplemental_files: ./dsc-style-bundle/supplemental-files/rancher
 
 asciidoc:
