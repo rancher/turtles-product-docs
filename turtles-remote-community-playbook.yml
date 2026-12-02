@@ -12,8 +12,7 @@ content:
 # Description: SUSE UI bundle
 ui:
   bundle:
-    url: https://github.com/rancher/product-docs-ui/blob/main/build/ui-bundle.zip?raw=true
-    snapshot: true
+    url: ./dsc-style-bundle/default-ui/ui-bundle.zip
   supplemental_files: ./turtles-supplemental-files
 
 runtime:
