@@ -1,6 +1,6 @@
 = Migrating from CAAPF to Fleet integration
 :description: Migrate CAPI clusters managed by the Cluster API Add-on Provider for Fleet (CAAPF) to Fleet integration before upgrading, using the migrate-caapf.sh script
-:revdate: 2026-11-23
+:revdate: 2026-12-09
 :page-revdate: {revdate}
 
 == Overview
@@ -102,6 +102,7 @@ After the `post` phase removes the old `Fleet` cluster, {product_name} removes t
 * `jq` is available on the `PATH`.
 * You have a backup of the management cluster.
 * No CAPI workload clusters are created or deleted during the migration.
+* No CAAPF-managed CAPI cluster is in the `fleet-default` or `fleet-local` namespace. See <<_limitations>>.
 
 == Migrate
 
@@ -233,6 +234,27 @@ The `BundleNamespaceMappings` make every migrated resource eligible for deployme
 * *Label collision*: a `clusterSelector` that only matched one cluster inside its namespace matches more clusters in `fleet-default`. Make the selector more specific.
 * *Missing or empty targets*: a resource with no `targets`, or with an empty `clusterSelector`, would be deployed to every cluster in `fleet-default`. Add explicit targets.
 * *`ClusterGroup` collisions*: a CAAPF `ClusterGroup` has an empty selector, the same `ClusterGroup` name exists in several namespaces with different selectors, or a `ClusterGroup` with that name already exists in `fleet-default`. Rename or remove the conflicting `ClusterGroup`.
+
+[#_limitations]
+== Limitations
+
+The migration script does not support CAAPF-managed CAPI clusters in the `fleet-default` or `fleet-local` namespace. CAAPF creates the `Fleet` cluster and its `ClusterGroups` in the CAPI cluster namespace, so for these clusters they are already in the namespace where Rancher creates the new `Fleet` cluster, and the script cannot migrate them safely.
+
+If the `pre` phase finds such a cluster, it logs an error like the following and exits before it scales down any controller or changes any resource:
+
+[,console]
+----
+[INFO] ERROR: CAPI cluster fleet-default/my-cluster is in fleet-default, which the migration script does not support.
+[INFO] Aborting pre-upgrade: no changes were made. See the Limitations section of the CAAPF migration documentation.
+----
+
+To check before you run the script, list the CAAPF-managed CAPI clusters in these namespaces:
+
+[,bash]
+----
+kubectl get clusters.cluster.x-k8s.io -A -o json \
+  | jq -r '.items[] | select(.metadata.namespace == "fleet-default" or .metadata.namespace == "fleet-local") | select(.metadata.finalizers // [] | index("fleet.addons.cluster.x-k8s.io")) | "\(.metadata.namespace)/\(.metadata.name)"'
+----
 
 == Troubleshooting
 
