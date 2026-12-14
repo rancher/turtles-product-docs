@@ -3,7 +3,7 @@
 :revdate: 2026-02-18
 :page-revdate: {revdate}
 
-このセクションでは、https://cluster-api.sigs.k8s.io/tasks/experimental-features/cluster-class/[ClusterClass]を{product_name}と共に使用する方法を説明します。
+このセクションでは、https://cluster-api.sigs.k8s.io/user/guide/configuration/cluster-class/index.html[ClusterClass]を{product_name}と共に使用する方法を説明します。
 
 == 前提条件
 

@@ -3,7 +3,7 @@
 :revdate: 2025-06-30
 :page-revdate: {revdate}
 
-En esta sección cubrimos la habilitación de la característica https://cluster-api.sigs.k8s.io/tasks/experimental-features/cluster-class/[*ClusterClass*] para un CAPIProvider.
+En esta sección cubrimos la habilitación de la característica https://cluster-api.sigs.k8s.io/user/guide/configuration/cluster-class/index.html[*ClusterClass*] para un CAPIProvider.
 
 [TIP]
 ====

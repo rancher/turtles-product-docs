@@ -3,7 +3,7 @@
 :revdate: 2026-02-18
 :page-revdate: {revdate}
 
-In diesem Abschnitt behandeln wir die Verwendung von https://cluster-api.sigs.k8s.io/tasks/experimental-features/cluster-class/[ClusterClass] mit dem {product_name}.
+In diesem Abschnitt behandeln wir die Verwendung von https://cluster-api.sigs.k8s.io/user/guide/configuration/cluster-class/index.html[ClusterClass] mit dem {product_name}.
 
 == Voraussetzungen
 
