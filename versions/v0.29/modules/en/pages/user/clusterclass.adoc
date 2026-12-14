@@ -385,7 +385,7 @@ kubectl apply -f https://raw.githubusercontent.com/rancher/turtles/refs/tags/{tu
 
 * Additionally, the https://capz.sigs.k8s.io/self-managed/cloud-provider-config[Azure Cloud Provider] will need to be installed on each downstream Cluster, for the nodes to be initialized correctly.
 +
-We can do this automatically using a https://cluster-api.sigs.k8s.io/tasks/cluster-resource-set[ClusterResourceSet] to apply the https://docs.rke2.io/add-ons/helm[HelmChart] downstream.
+We can do this automatically using a https://cluster-api.sigs.k8s.io/user/guide/workload/cluster-resource-set.html[ClusterResourceSet] to apply the https://docs.rke2.io/add-ons/helm[HelmChart] downstream.
 +
 [source,yaml,subs="attributes+"]
 ----
@@ -1091,7 +1091,7 @@ kubectl apply -f https://raw.githubusercontent.com/rancher/turtles/refs/tags/{tu
 * Cluster configuration
 +
 The vSphere Cloud Provider and the vSphere CSI controller need additional configuration to be applied on the downstream Cluster.
-We can do this automatically using a https://cluster-api.sigs.k8s.io/tasks/cluster-resource-set[ClusterResourceSet].
+We can do this automatically using a https://cluster-api.sigs.k8s.io/user/guide/workload/cluster-resource-set.html[ClusterResourceSet].
 The CPI and CSI charts can also be installed using the same workflow by applying the https://docs.rke2.io/add-ons/helm[HelmChart] downstream.
 +
 ** Configure the vSphere Cloud Provider controller:
