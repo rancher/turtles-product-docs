@@ -74,11 +74,11 @@ The `CAPIProvider.spec.version` can be set to pin the provider to a specific ver
 
 ifeval::["{build-type}" == "community"]
 When using `EnableAutomaticUpdates`, the *latest* version available depends on the upstream provider release.  +
-For a list of known providers, please refer to the https://cluster-api.sigs.k8s.io/clusterctl/commands/init#which-providers-can-i-use[clusterctl documentation].
+For a list of known providers, please refer to the https://cluster-api.sigs.k8s.io/reference/clusterctl/commands/init.html#which-providers-can-i-use[clusterctl documentation].
 endif::[]
 ifeval::["{build-type}" == "product"]
 For certified providers, when using `EnableAutomaticUpdates`, the *latest* version available is determined by the {product_name} embedded clusterctl configuration. Pinned versions are documented in the xref:../overview/certified.adoc#_list_of_certified_providers[certified providers table].  +
-For all other providers, please refer to the https://cluster-api.sigs.k8s.io/clusterctl/commands/init#which-providers-can-i-use[clusterctl documentation].
+For all other providers, please refer to the https://cluster-api.sigs.k8s.io/reference/clusterctl/commands/init.html#which-providers-can-i-use[clusterctl documentation].
 endif::[]
 
 Users can also limit the *latest* available version of any provider using the xref:../reference/clusterctlconfig.adoc#_override_a_capiprovider_version[ClusterctlConfig].
