@@ -28,7 +28,7 @@
 | *Kubeadm*
 | Kubeadm
 | 启动/控制平面
-| https://cluster-api.sigs.k8s.io/tasks/bootstrap/kubeadm-bootstrap[CABPK 文档]
+| https://cluster-api.sigs.k8s.io/user/guide/configuration/bootstrap/kubeadm-bootstrap/index.html[CABPK 文档]
 
 | *AWS*
 | CAPA

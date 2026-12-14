@@ -28,7 +28,7 @@ Esta es una lista de los Proveedores CAPI oficialmente certificados por Turtles.
 | *Kubeadm*
 | Kubeadm
 | Bootstrap/Plano de Control
-| https://cluster-api.sigs.k8s.io/tasks/bootstrap/kubeadm-bootstrap[documentos de CABPK]
+| https://cluster-api.sigs.k8s.io/user/guide/configuration/bootstrap/kubeadm-bootstrap/index.html[documentos de CABPK]
 
 | *AWS*
 | CAPA
