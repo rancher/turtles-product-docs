@@ -63,7 +63,7 @@ Typically versions are updated with any relese of {product_name}.
 ====
 
 In order to override a provider version, or to use a different registry to pull images, a `ClusterctlConfig` can be defined.  +
-For more information on image override, please refer to the upstream link:https://cluster-api.sigs.k8s.io/clusterctl/configuration#image-overrides[documentation].  
+For more information on image override, please refer to the upstream link:https://cluster-api.sigs.k8s.io/reference/clusterctl/configuration.html#image-overrides[documentation].  
 
 [source,yaml]
 ----

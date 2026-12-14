@@ -64,7 +64,7 @@ Normalmente, as versões são atualizadas com qualquer lançamento de {product_n
 ====
 
 Para substituir uma versão de provedor ou usar um registro diferente para puxar imagens, um `ClusterctlConfig` pode ser definido. +
-Para mais informações sobre a substituição de imagens, consulte a link:https://cluster-api.sigs.k8s.io/clusterctl/configuration#image-overrides[documentação] upstream.
+Para mais informações sobre a substituição de imagens, consulte a link:https://cluster-api.sigs.k8s.io/reference/clusterctl/configuration.html#image-overrides[documentação] upstream.
 
 [source,yaml]
 ----

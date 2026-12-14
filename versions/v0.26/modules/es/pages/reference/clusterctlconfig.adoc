@@ -64,7 +64,7 @@ Normalmente, las versiones se actualizan con cualquier lanzamiento de {product_n
 ====
 
 Para sobrescribir una versión de proveedor, o para usar un registro diferente para extraer imágenes, se puede definir un `ClusterctlConfig`. +
-Para más información sobre la anulación de imágenes, por favor consulta la link:https://cluster-api.sigs.k8s.io/clusterctl/configuration#image-overrides[documentación] de sentido ascendente.
+Para más información sobre la anulación de imágenes, por favor consulta la link:https://cluster-api.sigs.k8s.io/reference/clusterctl/configuration.html#image-overrides[documentación] de sentido ascendente.
 
 [source,yaml]
 ----
