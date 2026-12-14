@@ -1,0 +1,44 @@
+= v0.28.1
+:description: Review the v0.28.1 release to find updates to dependencies, notable changes, additions, and bug fixes for the Cluster API Add-on Provider Fleet migration script and Cluster API Provider RKE2
+:revdate: 2026-12-14
+:page-revdate: {revdate}
+
+== Description
+
+Release Date: 2026-12-11
+
+{product_name} `v0.28.1` is a patch release of the v0.28 series, which is shipped as part of Rancher `v2.16`. It brings bug fixes for the Cluster API Add-on Provider Fleet migration script and Cluster API Provider RKE2, and dependency updates.
+
+
+=== Notable Changes
+
+The https://turtles.docs.rancher.com/turtles/v0.28/en/user/caapf-migration.html[migration script] now refuses to run in the `fleet-default` and `fleet-local` namespaces, and no longer refers to Rancher v2.14.
+
+* Fix: add check to prevent script from running in `fleet-default` and `fleet-local` namespaces in https://github.com/rancher/turtles/pull/3153[#3153].
+* Fix: remove references to 2.14 from CAAPF migration script in https://github.com/rancher/turtles/pull/3152[#3152].
+
+=== Additions
+
+* Cluster API Provider RKE2 is bumped to `v0.27.4` (https://github.com/rancher/turtles/pull/3108[#3108], https://github.com/rancher/turtles/pull/3130[#3130]).
+* The `rancher-turtles-providers` chart is updated for `v0.28.1` (https://github.com/rancher/turtles/pull/3134[#3134], https://github.com/rancher/turtles/pull/3154[#3154]).
+* Kubernetes dependencies are updated to `v0.37.3` and Go to `v1.27.5` (https://github.com/rancher/turtles/pull/3128[#3128], https://github.com/rancher/turtles/pull/3144[#3144]).
+
+=== Bugfixes
+
+* The `kubeadm` provider manifests are now pinned to the same version as core Cluster API, so they no longer drift apart (https://github.com/rancher/turtles/pull/3112[#3112]).
+
+=== Full Changelog: 
+
+Review the full list of changes: https://github.com/rancher/turtles/compare/v0.28.0%E2%80%A6v0.28.1[v0.28.0...v0.28.1]
+
+== Download
+
+[cols="3,1,1" options="header" frame="all" grid="rows"]
+|===
+| Name | Created At | Updated At
+
+|| https://github.com/rancher/turtles/releases/download/v0.28.1/rancher-turtles-0.28.1.tgz[rancher-turtles-0.28.1.tgz] | 2026-12-11 | 2026-12-11
+
+|===
+
+__Information retrieved from https://github.com/rancher/turtles/releases/tag/v0.28.1[v0.28.1 GitHub release].__

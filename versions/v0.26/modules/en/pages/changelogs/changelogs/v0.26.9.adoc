@@ -1,0 +1,40 @@
+= v0.26.9
+:description: Review version v0.26.9 for security updates and Kubernetes dependency updates
+:revdate: 2026-12-14
+:page-revdate: {revdate}
+
+== Description
+
+
+Release Date: 2026-12-11
+
+This maintenance release includes routine security and Kubernetes dependency updates.
+
+
+=== Notable Changes
+
+* Bump Go to 1.26.12 by @yiannistri in https://github.com/rancher/turtles/pull/3141[#3141].
+* Use Go image from SUSE application collection by @yiannistri in https://github.com/rancher/turtles/pull/3044[#3044].
+
+=== Bug Fixes
+
+* Security: update golang.org/x/net to v0.62.0 by @renovate-rancher[bot] in https://github.com/rancher/turtles/pull/3000[#3000].
+* Security: update golang.org/x/crypto to v0.59.0 by @renovate-rancher[bot] in https://github.com/rancher/turtles/pull/3058[#3058].
+* Security: update go.opentelemetry.io/otel/trace to v1.47.0 by @renovate-rancher[bot] in https://github.com/rancher/turtles/pull/3057[#3057].
+* Update Kubernetes dependencies to v0.34.13 by @renovate-rancher[bot] in https://github.com/rancher/turtles/pull/3018[#3018].
+
+=== Full Changelog: 
+
+Review the full list of changes: https://github.com/rancher/turtles/compare/v0.26.8...v0.26.9[v0.26.8...v0.26.9]
+
+== Download
+
+[cols="3,1,1" options="header" frame="all" grid="rows"]
+|===
+| Name | Created At | Updated At
+
+| https://github.com/rancher/turtles/releases/download/v0.26.9/rancher-turtles-0.26.9.tgz[rancher-turtles-0.26.9.tgz] | 2026-12-11 | 2026-12-11
+
+|===
+
+__Information retrieved from https://github.com/rancher/turtles/releases/tag/v0.26.9[v0.26.9 GitHub release].__
