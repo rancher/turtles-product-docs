@@ -37,7 +37,7 @@ Review the full list of changes: https://github.com/rancher/turtles/compare/v0.2
 |===
 | Name | Created At | Updated At
 
-|| https://github.com/rancher/turtles/releases/download/v0.28.1/rancher-turtles-0.28.1.tgz[rancher-turtles-0.28.1.tgz] | 2026-12-11 | 2026-12-11
+| https://github.com/rancher/turtles/releases/download/v0.28.1/rancher-turtles-0.28.1.tgz[rancher-turtles-0.28.1.tgz] | 2026-12-11 | 2026-12-11
 
 |===
 
