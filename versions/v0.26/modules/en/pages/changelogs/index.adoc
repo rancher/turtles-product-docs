@@ -1,8 +1,9 @@
 = Release Notes
 :page-languages: [en, de, es, fr, ja, pt, zh]
-:revdate: 2026-11-12
+:revdate: 2026-12-14
 :page-revdate: {revdate}
 
+* xref:changelogs/changelogs/v0.26.9.adoc[v0.26.9]
 * xref:changelogs/changelogs/v0.26.8.adoc[v0.26.8]
 * xref:changelogs/changelogs/v0.26.7.adoc[v0.26.7]
 * xref:changelogs/changelogs/v0.26.6.adoc[v0.26.6]

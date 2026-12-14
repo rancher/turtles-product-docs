@@ -1,0 +1,43 @@
+= v0.27.5
+:description: Review the v0.27.5 release to find security dependency updates, toolchain and dependency updates
+:revdate: 2026-12-14
+:page-revdate: {revdate}
+
+== Description
+
+Release Date: 2026-12-11
+
+{product_name} `v0.27.5` is a patch release of the `v0.27` series, which is shipped as part of Rancher v2.15. It contains security-related dependency updates and build/toolchain maintenance. There are no functional changes or breaking changes.
+
+
+=== Notable Changes
+
+*Security dependency updates*
+
+* `golang.org/x/net` updated to `v0.62.0`.
+* `golang.org/x/crypto` updated to `v0.59.0`.
+* `go.opentelemetry.io/otel/trace` updated to `v1.47.0`.
+
+*Toolchain and dependency updates*
+
+* `Go` bumped to `1.26.12`.
+* Build now uses the Go image from the SUSE Application Collection.
+* Kubernetes dependencies updated to `v0.35.11`.
+* The rancher-turtles-providers chart is updated for `v0.27.5`.
+
+
+=== Full Changelog: 
+
+Review the full list of changes: https://github.com/rancher/turtles/compare/v0.27.4%E2%80%A6v0.27.5[v0.27.4...v0.27.5]
+
+== Download
+
+[cols="3,1,1" options="header" frame="all" grid="rows"]
+|===
+| Name | Created At | Updated At
+
+| https://github.com/rancher/turtles/releases/download/v0.27.5/rancher-turtles-0.27.5.tgz[rancher-turtles-0.27.5.tgz] | 2026-12-11 | 2026-12-11
+
+|===
+
+__Information retrieved from https://github.com/rancher/turtles/releases/tag/v0.27.5[v0.27.5 GitHub release].__
