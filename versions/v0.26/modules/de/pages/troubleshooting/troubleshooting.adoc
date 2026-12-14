@@ -7,7 +7,7 @@
 
 Dieser Leitfaden bietet Schritte zur Fehlersuche für Rancher Turtles und Cluster-API-(CAPI)-Cluster. Er behandelt häufige Probleme und deren Lösungen, um Ihnen zu helfen, eine stabile und funktionale Umgebung aufrechtzuerhalten.
 
-Bevor Sie diesen Leitfaden lesen, können Sie zunächst die offizielle https://cluster-api.sigs.k8s.io/user/troubleshooting[`troubleshooting`] Dokumentation für das CAPI-Projekt einsehen.
+Bevor Sie diesen Leitfaden lesen, können Sie zunächst die offizielle https://cluster-api.sigs.k8s.io/user/guide/troubleshooting.html[`troubleshooting`] Dokumentation für das CAPI-Projekt einsehen.
 
 Das Verständnis der Feinheiten sowohl von Rancher Turtles als auch von CAPI ist entscheidend für eine effektive Fehlersuche. Dieser Leitfaden soll Sie mit dem Wissen ausstatten, um grundlegende Probleme in Rancher Turtles und CAPI zu diagnostizieren und zu lösen.
 

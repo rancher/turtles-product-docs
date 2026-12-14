@@ -7,7 +7,7 @@
 
 本指南提供了 Rancher Turtles 和集群 API (CAPI) 集群的故障排除步骤。它涵盖了常见问题及其解决方案，以帮助您维护一个稳定和功能正常的环境。
 
-在阅读本指南之前，您可以先查看 CAPI 项目的官方 https://cluster-api.sigs.k8s.io/user/troubleshooting[`troubleshooting`] 文档。
+在阅读本指南之前，您可以先查看 CAPI 项目的官方 https://cluster-api.sigs.k8s.io/user/guide/troubleshooting.html[`troubleshooting`] 文档。
 
 理解 Rancher Turtles 和 CAPI 的复杂性对于有效的故障排除至关重要。本指南旨在为您提供诊断和解决 Rancher Turtles 和 CAPI 中基本问题的知识。
 

@@ -7,7 +7,7 @@
 
 このガイドは、Rancher Turtles と Cluster API (CAPI) クラスターのトラブルシューティング手順を提供します。一般的な問題とその解決策をカバーし、安定した機能的な環境を維持するのに役立ちます。
 
-このガイドを読む前に、まず CAPI プロジェクトの公式 https://cluster-api.sigs.k8s.io/user/troubleshooting[`troubleshooting`] ドキュメントを確認することができます。
+このガイドを読む前に、まず CAPI プロジェクトの公式 https://cluster-api.sigs.k8s.io/user/guide/troubleshooting.html[`troubleshooting`] ドキュメントを確認することができます。
 
 Rancher Turtles と CAPI の複雑さを理解することは、効果的なトラブルシューティングにとって重要です。このガイドは、Rancher Turtles と CAPI の基本的な問題を診断し解決するための知識を提供することを目的としています。
 
