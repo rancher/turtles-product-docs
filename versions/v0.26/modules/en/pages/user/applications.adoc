@@ -64,7 +64,7 @@ to your cluster once nodes are marked as `Ready`.
 
 == CAPI `ClusterResourceSet`
 
-The https://cluster-api.sigs.k8s.io/tasks/cluster-resource-set[`ClusterResourceSet` feature of Cluster API] allows you to install arbitrary
+The https://cluster-api.sigs.k8s.io/user/guide/workload/cluster-resource-set.html[`ClusterResourceSet` feature of Cluster API] allows you to install arbitrary
 applications on your CAPI workload clusters.
 
 It is the CAPI solution for automatically applying a set of resources to new and

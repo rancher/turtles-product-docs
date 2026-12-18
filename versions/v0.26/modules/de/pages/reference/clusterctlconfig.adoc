@@ -64,7 +64,7 @@ Typischerweise werden Versionen mit jeder Veröffentlichung von {product_name} a
 ====
 
 Um eine Anbieter-Version zu überschreiben oder eine andere Registry zum Abrufen von Bildern zu verwenden, kann ein `ClusterctlConfig` definiert werden. +
-Für weitere Informationen zur Bildüberschreibung konsultieren Sie bitte die Upstream link:https://cluster-api.sigs.k8s.io/clusterctl/configuration#image-overrides[Dokumentation].
+Für weitere Informationen zur Bildüberschreibung konsultieren Sie bitte die Upstream link:https://cluster-api.sigs.k8s.io/reference/clusterctl/configuration.html#image-overrides[Dokumentation].
 
 [source,yaml]
 ----

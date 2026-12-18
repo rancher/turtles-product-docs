@@ -35,7 +35,7 @@ This is a list of the CAPI Providers officially certified by SUSE. These provide
 | *Kubeadm*
 | Kubeadm
 | Bootstrap/Control Plane
-| https://cluster-api.sigs.k8s.io/tasks/bootstrap/kubeadm-bootstrap[CABPK docs]
+| https://cluster-api.sigs.k8s.io/user/guide/configuration/bootstrap/kubeadm-bootstrap/index.html[CABPK docs]
 |{kubeadm_version}
 
 | *AWS*

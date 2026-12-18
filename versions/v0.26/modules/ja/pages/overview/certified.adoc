@@ -28,7 +28,7 @@
 | *Kubeadm*
 | Kubeadm
 | 起動する/コントロールプレーン
-| https://cluster-api.sigs.k8s.io/tasks/bootstrap/kubeadm-bootstrap[CABPKマニュアル]
+| https://cluster-api.sigs.k8s.io/user/guide/configuration/bootstrap/kubeadm-bootstrap/index.html[CABPKマニュアル]
 
 | *AWS*
 | CAPA

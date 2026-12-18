@@ -34,7 +34,7 @@ endif::[]
 | *Kubeadm*
 | Kubeadm
 | Bootstrap/Control Plane
-| https://cluster-api.sigs.k8s.io/tasks/bootstrap/kubeadm-bootstrap[CABPK docs]
+| https://cluster-api.sigs.k8s.io/user/guide/configuration/bootstrap/kubeadm-bootstrap/index.html[CABPK docs]
 ifeval::["{build-type}" == "community"]
 |https://github.com/kubernetes-sigs/cluster-api/releases/latest[latest]
 endif::[]

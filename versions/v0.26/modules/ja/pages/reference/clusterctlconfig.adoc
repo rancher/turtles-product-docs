@@ -64,7 +64,7 @@ https://github.com/metal3-io/cluster-api-provider-metal3/releases/v1.10.1/infras
 ====
 
 プロバイダーのバージョンをオーバーライドするか、異なるレジストリを使用してイメージを取得するには、`ClusterctlConfig` を定義する必要があります。 +
-イメージのオーバーライドに関する詳細は、アップストリームの link:https://cluster-api.sigs.k8s.io/clusterctl/configuration#image-overrides[ドキュメント] を参照してください。
+イメージのオーバーライドに関する詳細は、アップストリームの link:https://cluster-api.sigs.k8s.io/reference/clusterctl/configuration.html#image-overrides[ドキュメント] を参照してください。
 
 [source,yaml]
 ----

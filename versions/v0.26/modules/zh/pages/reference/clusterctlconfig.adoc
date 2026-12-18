@@ -64,7 +64,7 @@ https://github.com/metal3-io/cluster-api-provider-metal3/releases/v1.10.1/infras
 ====
 
 为了覆盖提供者版本，或使用不同的注册表来拉取镜像，可以定义一个 `ClusterctlConfig`。 +
-有关镜像覆盖的更多信息，请参考上游 link:https://cluster-api.sigs.k8s.io/clusterctl/configuration#image-overrides[文档]。
+有关镜像覆盖的更多信息，请参考上游 link:https://cluster-api.sigs.k8s.io/reference/clusterctl/configuration.html#image-overrides[文档]。
 
 [source,yaml]
 ----

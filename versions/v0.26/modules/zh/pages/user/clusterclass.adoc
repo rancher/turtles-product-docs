@@ -3,7 +3,7 @@
 :revdate: 2026-02-18
 :page-revdate: {revdate}
 
-在本节中，我们将介绍如何使用 https://cluster-api.sigs.k8s.io/tasks/experimental-features/cluster-class/[ClusterClass] 与 {product_name}。
+在本节中，我们将介绍如何使用 https://cluster-api.sigs.k8s.io/user/guide/configuration/cluster-class/index.html[ClusterClass] 与 {product_name}。
 
 == 先决条件
 
